@@ -44,5 +44,8 @@
     "fmt:js:dry": "prettier --check \"./src/**/*.js\"",
     "lint": "eslint ./src --ext js,jsx --report-unused-disable-directives --max-warnings 0",
     "lint:fix": "eslint --ext .js ./src --fix"
+  },
+    "resolutions": {
+    "vite": "7.3.7"
   }
 }
